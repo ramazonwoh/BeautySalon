@@ -17,9 +17,11 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  height: 70px;
-  padding: 0 96px;
+  height: 60px;
+  /* padding: 0 10px; */
   box-sizing: border-box;
+  margin: auto;
+  max-width: 1200px;
 }
 .logo {
   font-size: 20px;
@@ -68,7 +70,7 @@
   height: 2px;
   background: #6bbfa0;
 }
-@media (max-width: 768px) {
+@media (max-width: 750px) {
   .header1 {
     padding: 0 20px;
   }
@@ -104,4 +106,94 @@
   .nav1.active::after {
     display: none;
   }
+}
+
+/* Slaydi 2 */
+
+.div1{
+    margin: auto;
+    background-color: rgb(251, 251, 251);
+}
+.div2{
+    margin: auto;
+    max-width: 1200px;
+    padding-top: 100px;
+    height: 500px;
+}
+.div3{
+    display: flex;
+    justify-content: space-between;
+}
+.img1 img{
+    width: 500px;
+    height: auto;
+    box-shadow: 50px -50px 3px #CCF4E6;
+    margin-right: 100px;
+    border-radius: 2px;
+}
+.text h1{
+    font-family: "Poppins", sans-serif;
+    width: 350px;
+    margin-bottom: 10px;
+}
+.text p{
+    font-family: "DM Sans", sans-serif;
+    width: 350px;
+    margin-bottom: 30px;
+}
+.text a{
+    background-color: #69B99D;
+    padding: 15px;
+    text-decoration: none;
+    color: white;
+    border-radius: 5px;
+}
+.text a:hover{
+    background-color:#569e84;
+}
+
+@media (max-width: 750px) {
+    .img1 {
+    order: -1;     /* акс аз ҳама пеш меояд */
+  }
+
+  .div2 {
+    max-width: 100%;
+    height: auto;              /* баландӣ аз мундариҷа */
+    padding: 40px 20px;        /* ба ҷои padding-top: 100px */
+    box-sizing: border-box;
+  }
+
+  /* Акс ва матн дар зери ҳам */
+  .div3 {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+  }
+
+  .img1 img {
+    width: 100%;
+    max-width: 335px;          /* аз экран калон нашавад */
+    height: auto;
+    margin-right: 0;           /* ба ҷои 100px */
+    margin-top: 50px;
+  }
+
+  .text {
+  width: 100%;
+  text-align: center;
+}
+
+.text h1,
+.text p {
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+.text a {
+  display: inline-block;
+}
 }
