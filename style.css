@@ -215,10 +215,9 @@
 .div_s1{
   display: flex;
   padding-top: 100px;
-  height: 600px;
+  height: 700px;
   max-width: 1300px;
   margin: auto;
-  padding-bottom: 100px;
 }
 .div_2 h1{
   font-family: "Poppins",sans-serif;
@@ -255,6 +254,127 @@
     width: 100%;
   }
   .div_2 p{
+    width: 100%;
+  }
+}
+
+/* Slaydi 4 */
+
+.slaydi4{
+  background-color: #F9F9F9;
+  height: 871px;
+}
+.s1{
+  margin: auto;
+  max-width: 1200px;
+}
+.s2 {
+  text-align: center;
+  padding-top: 160px;
+  width: 523px;
+  margin: auto;
+  margin-bottom: 80px;
+}
+.s2 h1{
+  font-family: "Poppins", sans-serif;
+  margin-bottom: 20px;
+}
+.s1 p{
+  font-weight: 500;
+  font-family: "DM Sans", sans-serif;
+  font-size: 18px;
+}
+.s2 span{
+  color: #7BC1A8;
+  font-weight: 700;
+  font-family: "DM Sans", sans-serif;
+  font-size: 18px;
+}
+.imgs{
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+}
+.img_1{
+  box-shadow: 0 0 10px rgb(197, 197, 197);
+  border-radius: 5px;
+  padding: 30px;
+  padding-bottom: 60px;
+  border-bottom: 3px solid #69B99D;
+}
+.img_1 img{
+  display: block;        /* блок, то марказ кор кунад */
+  width: 76px;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 2px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+.img_1 h1{
+  text-align: center;
+  font-weight: 700;
+  font-family: "Poppins", sans-serif;
+  font-size: 24px;
+  color: #0F241D;
+}
+.img_1 p{
+  width: 256px;
+  text-align: center;
+  font-family: "DM Sans", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  color: #767676;
+}
+@media (max-width: 550px) {
+
+  .s1 {
+    width: 100%;
+    height: auto;
+    padding: 0 20px;
+    box-sizing: border-box;
+  }
+
+  .s4 {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+    align-items: center;
+  }
+
+  .s2 {
+    width: 100%;
+    text-align: center;
+    padding: 0 10px;
+    box-sizing: border-box;
+  }
+
+  .s2 p {
+    width: 100%;
+    font-size: 14px;
+  }
+
+  .imgs {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    width: 100%;
+  }
+
+  .img_1 {
+    width: 100%;
+    max-width: 335px;     
+    box-sizing: border-box;
+  }
+
+  .img_1 p {
+    width: 100%;           
+    box-sizing: border-box;
+  }
+
+  .img_1 h1 {
     width: 100%;
   }
 }
