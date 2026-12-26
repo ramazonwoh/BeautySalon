@@ -70,7 +70,7 @@
   height: 2px;
   background: #6bbfa0;
 }
-@media (max-width: 750px) {
+@media (max-width: 550px) {
   .header1 {
     padding: 0 20px;
   }
@@ -147,24 +147,23 @@
     text-decoration: none;
     color: white;
     border-radius: 5px;
+    margin-bottom: 50px
 }
 .text a:hover{
     background-color:#569e84;
 }
 
-@media (max-width: 750px) {
+@media (max-width: 550px) {
     .img1 {
-    order: -1;     /* акс аз ҳама пеш меояд */
+    order: -1;     
   }
 
   .div2 {
     max-width: 100%;
-    height: auto;              /* баландӣ аз мундариҷа */
-    padding: 40px 20px;        /* ба ҷои padding-top: 100px */
+    height: auto;              
+    padding: 40px 20px;        
     box-sizing: border-box;
   }
-
-  /* Акс ва матн дар зери ҳам */
   .div3 {
     flex-direction: column;
     align-items: center;
@@ -174,26 +173,88 @@
 
   .img1 img {
     width: 100%;
-    max-width: 335px;          /* аз экран калон нашавад */
+    max-width: 335px;          
     height: auto;
-    margin-right: 0;           /* ба ҷои 100px */
+    margin-right: 0;           
     margin-top: 50px;
   }
 
   .text {
-  width: 100%;
-  text-align: center;
+    width: 100%;
+    text-align: center;
+  }
+
+  .text h1,
+  .text p {
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
 }
 
-.text h1,
-.text p {
-  width: 100%;
-  margin-left: auto;
-  margin-right: auto;
-  text-align: center;
+  .text a {
+    display: inline-block;
+  }
 }
 
-.text a {
-  display: inline-block;
+/* slaydi 3 */
+
+.div_s2 img{
+  width: 617px;
+  height: auto;
+  box-shadow: -100px -50px 3px #CCF4E6;
+  margin-right: 100px;
+  border-radius: 2px;
+  margin-left: 0;
 }
+.slaydi3{
+  margin: auto;
+  border-bottom: 0.5px solid #69B99D;
+  border-top: 0.5px solid #8dc1ae;
+}
+.div_s1{
+  display: flex;
+  padding-top: 100px;
+  height: 600px;
+  max-width: 1300px;
+  margin: auto;
+  padding-bottom: 100px;
+}
+.div_2 h1{
+  font-family: "Poppins",sans-serif;
+  color: #0F241D;
+  width: 700;
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+.div_2 p{
+  font-family: "DM Sans", sans-serif;
+  width: 510px;
+  color: #767676;
+  font-size: 16px;
+  font-weight: 400;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 550px){
+  .div_s2 img {
+    width: 100%;
+    max-width: 100%;
+    margin-left: 0;
+    margin-right: 0;     
+    margin-top: 100px;
+  }
+  .div_s1{
+    flex-direction: column;
+    max-width: 100%;
+    height: auto;              
+    padding: 40px 20px;        
+    box-sizing: border-box;
+  }
+  .div_2 h1{
+    width: 100%;
+  }
+  .div_2 p{
+    width: 100%;
+  }
 }
