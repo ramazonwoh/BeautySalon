@@ -303,7 +303,7 @@
   border-bottom: 3px solid #69B99D;
 }
 .img_1 img{
-  display: block;        /* блок, то марказ кор кунад */
+  display: block;        
   width: 76px;
   height: auto;
   margin: 0 auto;
@@ -327,6 +327,14 @@
   color: #767676;
 }
 @media (max-width: 550px) {
+  .slaydi4,
+  .s1,
+  .s4 {
+    height: auto;          
+    min-height: 0;
+    padding-bottom: 20px;  
+  }
+
 
   .s1 {
     width: 100%;
@@ -377,4 +385,294 @@
   .img_1 h1 {
     width: 100%;
   }
+}
+
+/* slaydi 5 */
+
+.slaydi5{
+  height: 826px;
+}
+.sl1{
+  margin: auto;
+  max-width: 1200px;
+}
+.s_h1 h1{
+  margin: auto;
+  text-align: center;
+  padding-top: 200px;
+  margin-bottom: 80px;
+  width: 400px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  color: #0F241D;
+}
+.box{
+  display: flex;
+  justify-content: space-around;
+    gap: 5px;
+}
+.box1{
+  border-radius: 5px;
+  padding: 39px;
+  width: 550px;
+  box-shadow: 0 0 10px #00000014;
+}
+.box1 p{
+  width: 440px;
+  letter-spacing: 1px;
+  font-family: "DM Sans", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  margin-bottom: 30px;
+}
+.photo{
+  display: flex;
+  align-items: center;
+}
+.photo img{
+  padding-right: 30px;
+}
+.photo p{
+  color: gray;
+  font-weight: 400;
+  font-family: "DM Sans", sans-serif;
+  font-size: 16px;
+}
+.k::before {
+  content: "\201C";      
+  color: #6bbfa0;        
+  font-size: 40px;
+  font-family: Georgia, serif;
+  margin-right: 2px;
+  margin-bottom: 0px;
+}
+.radio {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.dot {
+  appearance: none;        
+  -webkit-appearance: none;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #d9d9d9;     
+  margin: 0;
+  cursor: pointer;
+}
+
+.dot:checked {
+  background: #6bbfa0;     
+}
+@media (max-width: 550px) {
+  
+  .slaydi5 {
+    height: auto;
+    padding-top: 50px;     
+  }
+
+  .sl1 {
+    flex-direction: column;
+    width: 100%;
+    height: auto;          
+    padding: 5px 0;
+    box-sizing: border-box;
+  }
+
+  .sl2 {
+    width: 100%;
+  }
+  .s_h1 h1{
+    width: 100%;
+    padding: 0 10px;
+    box-sizing: border-box;
+    text-align: left;
+  }
+
+  .s_h1 h1 {
+    width: 100%;
+    font-size: 28px;
+  }
+  .box {
+    display: flex;
+    gap: 0;                       
+    overflow-x: auto;              
+    scroll-snap-type: x mandatory; 
+    padding: 0 20px;
+    box-sizing: border-box;
+    scrollbar-width: none;    
+  }
+
+  .box::-webkit-scrollbar {
+    display: none;
+  }
+
+  .box1 {
+    flex: 0 0 100%;                
+    padding: 25px;                 
+    box-sizing: border-box;
+    scroll-snap-align: center;
+  }
+
+  .box1 p {
+    width: 100%;                   
+  }
+}
+
+/* Slaydi 6 */
+
+.contact {
+  background: #f9f9f9;
+  padding: 100px 0;
+  font-family: "DM Sans", Arial, sans-serif;
+}
+
+.contact__inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.contact__left {
+  width: 330px;
+}
+
+.contact__left h2 {
+  font-family: "Poppins", sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #0f241d;
+  margin: 0 0 16px;
+}
+
+.contact__left p {
+  font-size: 13px;
+  line-height: 1.6;
+  color: #767676;
+  margin: 0 0 24px;
+}
+
+.contact__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  background: #6bbfa0;
+  color: #ffffff;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.contact__btn:hover {
+  background: #569e84;
+}
+
+.contact__info {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 14px;
+  color: #767676;
+}
+
+.contact__info li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 26px;
+}
+
+.contact__info i {
+  color: #6bbfa0;
+  font-size: 16px;
+  width: 20px;
+  text-align: center;
+}
+
+.footer {
+  background: #6bbfa0;
+  padding: 50px 0;
+  color: #ffffff;
+  font-family: "DM Sans", Arial, sans-serif;
+}
+
+.footer__inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.footer__logo {
+  font-family: "Poppins", sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: #0f241d;
+  margin-bottom: 16px;
+}
+
+.footer__logo span {
+  color: #ffffff;
+}
+
+.footer__left p {
+  font-size: 12px;
+  margin: 0 0 10px;
+}
+
+.footer__social {
+  display: flex;
+  gap: 10px;
+}
+
+.footer__social a {
+  color: #ffffff;
+  font-size: 16px;
+  text-decoration: none;
+}
+@media (max-width: 550px) {
+
+  .contact {
+    padding: 60px 0;
+  }
+
+  .contact__inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 40px;
+    padding: 0 20px;
+  }
+
+  .contact__left {
+    width: 100%;
+  }
+
+  .contact__left h2 {
+    font-size: 26px;
+  }
+
+  .contact__info {
+    width: 100%;
+  }
+
+  .footer {
+    padding: 40px 0;
+  }
+
+  .footer__inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+    padding: 0 20px;
+  }
+
 }
